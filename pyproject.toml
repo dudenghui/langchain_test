@@ -1,0 +1,19 @@
+[project]
+name = "langchain_test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dashscope>=1.24.9",
+    "ipykernel>=7.1.0",
+    "langchain>=1.0.3",
+    "langchain-community>=0.4.1",
+    "langchain-deepseek>=1.0.0",
+    "openai>=2.7.1",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.3",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "uv>=0.9.7",
+]
