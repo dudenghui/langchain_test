@@ -77,6 +77,7 @@ qwen_model = ChatOpenAI(
 # for chunk in qwen_model.stream(question):
 #         print(chunk.content, end="", flush=True)
 
+# ————————————————————————————————————结构化输出——————————————————————————————————————————————————————
 from pydantic import BaseModel, Field
 
 class Movie(BaseModel):

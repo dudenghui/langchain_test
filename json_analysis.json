@@ -1,0 +1,28 @@
+ {
+    'model': {
+        'messages': [
+            AIMessage(
+                content='', 
+                additional_kwargs={}, 
+                response_metadata={
+                    'finish_reason': 'tool_calls', 'model_name': 'qwen-flash', 'model_provider': 'openai'
+                }, 
+                id='lc_run--cd5d3e76-5702-41f3-ac7c-5bd900c67bf6', 
+                tool_calls=[
+                    {
+                        'name': 'tavily_search', 
+                        'args': {
+                            'query': 'Xpeng new robot release reviews', 
+                            'search_depth': 'advanced', 
+                            'topic': 'news', 
+                            'time_range': 'week'
+                            }, 
+                        'id': 'call_b01372fb841b40d790794d', 
+                        'type': 'tool_call'
+                    }
+                ]
+            )
+        ]
+    }   
+}
+
