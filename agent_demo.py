@@ -3,6 +3,7 @@ from langchain.agents import create_agent
 from langchain_deepseek import ChatDeepSeek
 # from langchain_community.tools.tavily_search import TavilySearchResults
 from langchain_tavily import TavilySearch
+from langchain_core.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from dotenv import load_dotenv
 import os
 import random
@@ -22,6 +23,8 @@ model = ChatOpenAI(
     base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
     model="qwen-flash",
     streaming=True,
+    callbacks=[StreamingStdOutCallbackHandler()],  # 添加这一行
+    temperature=0.7  # 可以适当调整温度值
 )
 
 from langchain.tools import tool
